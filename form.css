@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background:#f4f4f4;
+}
+
+/* Start Top Bar */
+.top-bar{
+    background:#ff6600;
+    padding: 25px 50px;
+}
+.top-bar a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.top-bar i{
+    margin-right: 10px;
+}
+/* End Top Bar */
+
+/* Start Form */
+.booking-page{
+    min-height: 100vh;
+}
+.form-container{
+    max-width: 700px;
+    margin: 50px auto;
+    text-align: center;
+}
+.icon{
+    font-size: 70px;
+    color: #ff6600;
+}
+.form-container h1{
+    font-size: 55px;
+    margin-top: 15px;
+}
+.line{
+    width: 80px;
+    height: 4px;
+    background:#ff6600;
+    margin: 15px auto 40px;
+}
+form{
+    width: 100%;
+}
+.input-box{
+    background:white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    margin-bottom: 20px;
+}
+.input-box i{
+    color:#999;
+    font-size: 22px;
+    margin-right: 15px;
+}
+.input-box input{
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 18px;
+}
+.button {
+    padding: 1em 2em;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    background: orangered;
+    color: white;
+    transition: all 1000ms;
+    font-size: 15px;
+    position: relative;
+    overflow: hidden;
+}
+button:hover {
+    color: #ffffff;
+    transform: scale(1.1);
+    outline: 2px solid gold;
+    box-shadow: 4px 5px 17px -4px goldenrod;
+}
+button::before{
+    content: "";
+    position: absolute;
+    left: -50px;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background-color: goldenrod;
+    transform: skewX(45deg);
+    z-index: -1;
+    transition: width 1000ms;
+}
+button:hover::before {
+    width: 250%;
+}
+button::after{
+    content: "";
+    position: absolute;
+    right: -50px;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background-color: goldenrod;
+    transform: skewX(45deg);
+    z-index: -1;
+    transition: width 1000ms;
+}
+button:hover::after {
+    width: 250%;
+}
+/* End Form */
+
+@media (max-width: 1024px){
+    .top-bar{
+        padding: 20px 4%;
+    }
+    .form-container{
+        padding: 5px 4% 45px;
+    }
+    .form-container .icon{
+        font-size: 70px;
+    }
+    .form-container h1{
+        font-size: 60px;
+    }
+    .form-container .line{
+        width: 80px;
+        height: 3px;
+    }
+    .input-box{
+        height: 70px;
+        margin-bottom: 15px;
+    }
+    button{
+    height: 60px;
+    font-size: 25px;
+    }
+}
+
+@media (max-width: 768px){
+    .top-bar{
+        padding: 14px 4%;
+    }
+    .form-container{
+        padding: 5px 4% 45px;
+    }
+    .form-container .icon{
+        font-size: 50px;
+    }
+    .form-container h1{
+        font-size: 40px;
+    }
+    .form-container .line{
+        width: 80px;
+        height: 2px;
+        background:#ff6600;
+        margin: 15px auto 40px;
+    }
+    .input-box{
+        height: 60px;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 480px){
+    .top-bar{
+        padding: 14px 4%;
+    }
+    .form-container{
+        padding: 5px 4% 45px;
+    }
+    .form-container .icon{
+        font-size: 50px;
+    }
+    .form-container h1{
+        font-size: 40px;
+    }
+    .form-container .line{
+        width: 80px;
+        height: 2px;
+        background:#ff6600;
+        margin: 15px auto 40px;
+    }
+    .input-box{
+        height: 60px;
+        margin-bottom: 10px;
+    }
+    .input-box:hover{
+        border: 1px solid #e65c00;
+    }
+}
